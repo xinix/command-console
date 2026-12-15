@@ -1,0 +1,5 @@
+{
+  "name": "command-console",
+  "owner": { "name": "xinix" },
+  "plugins": [{ "name": "command-console", "source": "./" }]
+}
